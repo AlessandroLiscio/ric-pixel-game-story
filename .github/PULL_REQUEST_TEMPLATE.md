@@ -8,9 +8,40 @@ One keyword per issue, because GitHub closes only the issue right after each key
 
 Closes #
 
-## Proof
+## Type of change
 
-The check that was run and its PASS line.
+Tick one. It must match the Conventional Commit type of the title.
+
+- [ ] `feat` new capability
+- [ ] `fix` bug fix
+- [ ] `perf` performance
+- [ ] `refactor` neither fix nor feature
+- [ ] `docs` documentation only
+- [ ] `test` tests only
+- [ ] `build` build system, dependencies, packaging
+- [ ] `ci` workflows or pipeline scripts
+- [ ] `chore` maintenance
+- [ ] `revert` reverts a commit
+
+## Picture
+
+The smallest view that shows the change: a diagram, a screenshot or a short before and after.
+
+## Evidence
+
+Before: the check that showed the problem and its real output line.
+
+After: the same check and its real output line.
+
+## Merge danger
+
+One-way or two-way door, and how much could break.
+
+## Breaking changes
+
+None
+
+## Reviews
 
 Reviews: code-review (Codex) N findings, simplify N, security (Codex) N or skipped (reason)
 
